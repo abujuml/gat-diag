@@ -1,0 +1,1 @@
+{"actorSpecification": 1, "name": "gat-diag", "title": "gat-diag", "version": "0.1", "buildTag": "latest", "inputSchema": {"title": "x", "type": "object", "schemaVersion": 1, "properties": {}}}
